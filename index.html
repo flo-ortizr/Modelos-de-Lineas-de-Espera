@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Modelos de Líneas de Espera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Calculadora de Modelos de Líneas de Espera</h1>
+
+<select id="modelo">
+  <option value="mm1">M/M/1</option>
+  <option value="mmk">M/M/k</option>
+  <option value="mg1">M/G/1</option>
+  <option value="md1">M/D/1</option>
+  <option value="mm1finita">M/M/1 Fuente Finita</option>
+  <option value="mmkfinita">M/M/k Fuente Finita</option>
+  <option value="little">Flujo de Little</option>
+</select>
+
+<div id="inputs"></div>
+
+<label>
+  <input type="checkbox" id="usarCosto"> Calcular costo
+</label>
+
+<div id="costos" style="display:none;">
+  <input type="number" id="cw" placeholder="Costo espera">
+  <input type="number" id="cs" placeholder="Costo servicio">
+</div>
+
+<button onclick="calcular()">Calcular</button>
+
+<h2>Resultados</h2>
+<pre id="resultado"></pre>
+
+<script src="app.js"></script>
+</div>
+</body>
+</html>
